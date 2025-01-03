@@ -1,0 +1,88 @@
+{
+  "config": {
+    "user": {
+      "phone": "13107030395",
+      "password": "Tyx.20040621"
+    },
+    "clockIn": {
+      "mode": "daily",
+      "location": {
+        "address": "湖南省·株洲市·攸县·在人社（攸县江桥街道
+奥林村综合服务中心）附近",
+        "latitude": "27.013326",
+        "longitude": "113.274526",
+        "province": "湖南省",
+        "city": "株洲市",
+        "area": "攸县"
+      },
+      "imageCount": 0,
+      "description": [
+        "今天天气不错",
+        "今天天气很好",
+        "今天天气不太好"
+      ],
+      "specialClockIn": false,
+      "customDays": [
+        1,
+        3,
+        5
+      ]
+    },
+    "reportSettings": {
+      "daily": {
+        "enabled": false,
+        "imageCount": 0
+      },
+      "weekly": {
+        "enabled": true,
+        "imageCount": 0,
+        "submitTime": 4
+      },
+      "monthly": {
+        "enabled": false,
+        "imageCount": 0,
+        "submitTime": 29
+      }
+    },
+    "ai": {
+      "model": "gpt-4o-mini",
+      "apikey": "sk-osdhgosdipghpsdgjiosfvinoips",
+      "apiUrl": "https://api.openai.com/"
+    },
+    "pushNotifications": [
+      {
+        "type": "Server",
+        "enabled": true,
+        "sendKey": "your_key"
+      },
+      {
+        "type": "PushPlus",
+        "enabled": true,
+        "token": "your_token"
+      },
+      {
+        "type": "AnPush",
+        "enabled": true,
+        "token": "your_token",
+        "channel": "通道ID,多个用英文逗号隔开",
+        "to": "根据官方文档获取"
+      },
+      {
+        "type": "WxPusher",
+        "enabled": true,
+        "spt": "your_spt"
+      },
+      {
+        "type": "SMTP",
+        "enabled": true,
+        "host": "smtp服务地址",
+        "port": 465,
+        "username": "发件人邮箱",
+        "password": "smtp密码",
+        "from": "发件人名称",
+        "to": "收件人邮箱"
+      }
+    ],
+    "device": "{brand: TA J20, systemVersion: 17, Platform: Android, isPhysicalDevice: true, incremental: K23V10A}"
+  }
+}
